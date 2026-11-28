@@ -202,10 +202,10 @@ blr_mean, blr_std = predict_blr(Phi_grid, posterior_mean, posterior_cov, beta=be
 print('Posterior mean weights:', posterior_mean)
 ```
 
-![Synthetic regression data with a deliberate epistemic gap](notebooks/figures/epistemic_gap_plot_1.png)
+![Synthetic regression data with a deliberate epistemic gap](epistemic_gap_plot_1.png)
 *Figure 1: Noisy observations ($y = \sin(1.4x) + 0.15x + \epsilon$, $\epsilon \sim \mathcal{N}(0, 0.35^2)$) sampled on two disconnected intervals, leaving an unobserved gap around the origin (shaded)[cite: 1].*
 
-![OLS vs BLR 90% predictive band](notebooks/figures/epistemic_gap_plot_2.png)
+![OLS vs BLR 90% predictive band](epistemic_gap_plot_2.png)
 *Figure 2: Degree-5 polynomial fit comparing Ordinary Least Squares (left) against Bayesian Linear Regression (right, $\alpha = 1.0$, $\beta = 1/0.35^2$)[cite: 2]. OLS assigns a uniform residual half-width ($0.55$) across the entire domain, whereas the BLR $90\%$ predictive band widens through the unobserved gap and near the boundaries ($x = \pm 3$) where data density drops[cite: 2].*
 
 <script>
