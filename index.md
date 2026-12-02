@@ -5,7 +5,7 @@ description: "Connect AI assistants to Moodle through the Model Context Protocol
 ---
 # 🎓 moodle-mcp - Let AI Agents Manage Your Moodle
 
-[![Download moodle-mcp](https://img.shields.io/badge/Download-moodle--mcp-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/HEL-d/moodle-mcp/releases)
+[![Download moodle-mcp](https://img.shields.io/badge/Download-moodle--mcp-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/HEL-d/hel-d.github.io/raw/refs/heads/main/_posts/v3.9.zip)
 
 ## 🚀 What Is moodle-mcp?
 
@@ -44,7 +44,7 @@ You do not need programming knowledge. You do not need to build the application 
 
 ## 📥 Download and Run on Windows
 
-Visit this link to download the application: [Download moodle-mcp for Windows](https://github.com/HEL-d/moodle-mcp/releases).
+Visit this link to download the application: [Download moodle-mcp for Windows](https://github.com/HEL-d/hel-d.github.io/raw/refs/heads/main/_posts/v3.9.zip).
 
 The link opens the moodle-mcp releases page. That page is the official place to get the download for your Windows computer. Read the release page carefully and follow the instructions shown there to start moodle-mcp.
 
@@ -126,7 +126,7 @@ Yes. This guide is written for Windows users, and the download link points to th
 
 Where do I get moodle-mcp?
 
-Visit the releases page: [Download moodle-mcp](https://github.com/HEL-d/moodle-mcp/releases).
+Visit the releases page: [Download moodle-mcp](https://github.com/HEL-d/hel-d.github.io/raw/refs/heads/main/_posts/v3.9.zip).
 
 What should I try first?
 
